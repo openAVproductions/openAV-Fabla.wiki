@@ -8,14 +8,13 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 
 ## Features
 - 16 pads, 4 banks
-- Easy preview / load of samples
+- Easy preview / load of samples / drag-drop from file browser
 
 ### Pad Features
 - FX per sample (2xFilter with reso, other suggestions?)
 - Stereo and Mono samples
 - Adjustable start time
 - Renaming pads / Samples (or smarter presentation of names)
-
 
 #### Wishlist
 - Entire UI resizes: this can be a bit tricky, but perhaps. I'll check it out.
