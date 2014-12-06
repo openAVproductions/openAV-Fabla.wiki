@@ -1,0 +1,12 @@
+Welcome to the Fabla wiki!
+
+You probably want to look at http://openavproductions.com/fabla.
+
+# Fabla 2.0 Road Map
+This section details the accepted ideas for Fabla 2.0. If you wish to discuss ideas, please post at https://github.com/harryhaaren/openAV-Fabla/issues/36 : I recieve email notification of posts, and will respond in a timely manner.
+
+### Features
+-16 pads, 4 banks
+-Stereo and Mono samples
+-Easy preview / load of samples
+-FX per sample (2xFilter with reso, other suggestions?)
