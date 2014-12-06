@@ -9,6 +9,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 ## Features
 - 16 pads, 4 banks
 - Easy preview / load of samples / drag-drop from file browser
+- LV2 requiredFeature state:makePath; for portable presets
 
 ### Pad Features
 - FX per sample
