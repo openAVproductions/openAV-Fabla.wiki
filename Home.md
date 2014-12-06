@@ -6,7 +6,7 @@ If you are actually here to discuss new features for Fabla 2.0, then you're in t
 # Fabla 2.0 Road Map
 This section details the accepted ideas for Fabla 2.0. If you wish to discuss ideas, please post at https://github.com/harryhaaren/openAV-Fabla/issues/36 : I recieve email notification of posts, and will respond in a timely manner.
 
-### Features
+## Features
 - 16 pads, 4 banks
 - Easy preview / load of samples
 
