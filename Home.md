@@ -11,7 +11,8 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - Easy preview / load of samples / drag-drop from file browser
 
 ### Pad Features
-- FX per sample (2xFilter with reso, other suggestions?)
+- FX per sample
+  - 2x Filter (Switchable High/Low/Band-pass with Resonance)  
 - Stereo and Mono samples
 - Adjustable start time
 - Renaming pads / Samples (or smarter presentation of names)
