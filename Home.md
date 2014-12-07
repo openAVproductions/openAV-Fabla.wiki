@@ -9,17 +9,22 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 ## Features
 - 16 pads, 4 banks
 - Easy preview / load of samples / drag-drop from file browser
-- Loads "drum-loop" samples, with auto-slicing
+- Loads "drum-loop" samples, with auto-slicing (aubio onset?)
 - LV2 requiredFeature state:makePath; for portable presets
 
 ### Pad Features
 - FX per sample
-  - 2x Filter (Switchable High/Low/Band-pass with Resonance)  
+  - 2x Filter (Switchable High/Low/Band-pass with Resonance)
+- FX *send* for Reverb
 - Velocity -> Filter Cutoff ([details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65944670))
 - Stereo and Mono samples
 - Adjustable start time
 - Renaming pads / Samples (or smarter presentation of names)
 - Retrigger ([Refactor style](https://cloud.githubusercontent.com/assets/106664/5331813/dfe8f690-7e32-11e4-88ad-ff2baae1f8ad.png))
+
+### Master features
+- FX
+  - Reverb (each sample has a "send" dial for the reverb, and the reverb is wet-only)
 
 #### Wishlist
 - Entire UI resizes: this can be a bit tricky, but perhaps. I'll check it out.
