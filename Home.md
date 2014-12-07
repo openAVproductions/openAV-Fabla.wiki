@@ -25,6 +25,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 ### Master features
 - FX
   - Reverb (each sample has a "send" dial for the reverb, and the reverb is wet-only)
+  - Delay (send dial)
 
 #### Wishlist
 - Entire UI resizes: this can be a bit tricky, but perhaps. I'll check it out.
