@@ -15,6 +15,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 ### Pad Features
 - FX per sample
   - 2x Filter (Switchable High/Low/Band-pass with Resonance)  
+- Velocity -> Filter Cutoff ([details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65944670))
 - Stereo and Mono samples
 - Adjustable start time
 - Renaming pads / Samples (or smarter presentation of names)
