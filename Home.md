@@ -19,7 +19,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - Stereo and Mono samples
 - Adjustable start time
 - Renaming pads / Samples (or smarter presentation of names)
-- Retrigger (Refactor style)
+- Retrigger ([Refactor style](https://cloud.githubusercontent.com/assets/106664/5331813/dfe8f690-7e32-11e4-88ad-ff2baae1f8ad.png))
 
 #### Wishlist
 - Entire UI resizes: this can be a bit tricky, but perhaps. I'll check it out.
