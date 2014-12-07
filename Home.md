@@ -18,6 +18,8 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - Stereo and Mono samples
 - Adjustable start time
 - Renaming pads / Samples (or smarter presentation of names)
+- Retrigger (Refactor style)
 
 #### Wishlist
 - Entire UI resizes: this can be a bit tricky, but perhaps. I'll check it out.
+- Ring Modulation: [see here for details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65942480)
