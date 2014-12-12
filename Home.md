@@ -18,6 +18,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - FX *send* for Reverb
 - Velocity -> Filter Cutoff ([details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65944670))
 - Stereo and Mono samples
+- Velocity layers
 - Adjustable start time
 - Renaming pads / Samples (or smarter presentation of names)
 - Retrigger ([Refactor style](https://cloud.githubusercontent.com/assets/106664/5331813/dfe8f690-7e32-11e4-88ad-ff2baae1f8ad.png))
