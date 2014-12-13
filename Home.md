@@ -7,34 +7,44 @@ If you are actually here to discuss new features for Fabla 2.0, then you're in t
 This section details the accepted ideas for Fabla 2.0. If you wish to discuss ideas, please post at https://github.com/harryhaaren/openAV-Fabla/issues/36 : I recieve email notification of posts, and will respond in a timely manner.
 
 ## Features
-- 16 pads, 4 banks
-- Easy preview / load of samples / drag-drop from file browser
-- Loads "drum-loop" samples, with auto-slicing (aubio onset?)
-- LV2 requiredFeature state:makePath; for portable presets
+- :ballot_box_with_check: 16 pads, 4 banks 
+- :white_large_square: Easy preview and load of samples
+- :white_large_square: Drag-N-Drop from file browser
+- :white_large_square: LV2 requiredFeature state:makePath; for portable presets
 
 ### Pad Features
-- FX per sample
-  - 2x Filter (Switchable High/Low/Band-pass with Resonance)
-  - Bitcrushing, Samplerate reduction
-  - Distortion 
-- FX *send* for Reverb / Delay busses
-- Velocity -> Filter Cutoff ([details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65944670))
-- Stereo and Mono samples
-- Multi-sampled
-  - Velocity layers
-  - Round robin triggering
-- Repitch playback (using resampling)
-- Mute groups
-- Trigger modes( play-to-end, note-off )
-- Adjustable start time
-- Renaming pads / Samples (or smarter presentation of names)
-- Retrigger ([Refactor style](https://cloud.githubusercontent.com/assets/106664/5331813/dfe8f690-7e32-11e4-88ad-ff2baae1f8ad.png))
+- :white_check_mark:FX per sample
+  -  :ballot_box_with_check: 2x Filter (Switchable High/Low/Band-pass with Resonance)
+  - :white_check_mark: Bitcrushing, Samplerate reduction
+  - :white_check_mark: Distortion
+- :white_large_square: FX *send* for Reverb / Delay busses
+- :white_large_square: Velocity -> Filter Cutoff ([details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65944670))
+- :white_check_mark: Stereo and Mono samples
+- :white_check_mark: Multi-sampled
+  - :white_check_mark: Single Sample
+  - :white_check_mark: Velocity layers
+  - :white_check_mark: Round Robin switching
+- :white_large_square: Repitch playback (using resampling)
+- :white_large_square: Mute groups
+- :white_large_square: Trigger modes( play-to-end, note-off )
+- :white_large_square: Adjustable start time
+- :white_large_square: Renaming pads / Samples (or smarter presentation of names)
 
 ### Master features
-- FX
-  - Reverb (each sample has a "send" dial for the reverb, and the reverb is wet-only)
-  - Delay (send dial)
+- :white_large_square: Master FX
+  - :white_large_square: Filters
+  - :white_large_square: Bitcrush / SampRate Reduction
+  - :white_large_square: Distortion
+  - :white_large_square: Expansion / Limiting
+  - :white_large_square: 4-band parametric EQ
+  - :white_large_square: AuxBus returns
+- :white_large_square: AuxBus FX
+  - :white_large_square: Reverb: Time, Damping parameters (Roomy, 100% wet - its an AuxBus)
+  - :white_large_square: Delay: Time, Volume and Feedback (Della, 100% wet - its an AuxBus)
 
-#### Wishlist
-- Entire UI resizes: this can be a bit tricky, but perhaps. I'll check it out.
-- Ring Modulation: [see here for details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65942480)
+#### Wishlist (Probably 2.1)
+- :white_large_square: Entire UI resize: this can be a bit tricky, but perhaps. I'll check it out.
+- :white_large_square: Ring Modulation: [see here for details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65942480).
+- :white_large_square: Retrigger ([Refactor style](https://cloud.githubusercontent.com/assets/106664/5331813/dfe8f690-7e32-11e4-88ad-ff2baae1f8ad.png)).
+- :white_large_square: Control groups (like mute-groups)
+- :white_large_square: Loads "drum-loop" samples, with auto-slicing (aubio onset)
