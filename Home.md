@@ -15,8 +15,8 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 ### Pad Features
 - :white_check_mark:FX per sample
   -  :ballot_box_with_check: 2x Filter (Switchable High/Low/Band-pass with Resonance)
-  - :white_check_mark: Bitcrushing, Samplerate reduction
-  - :white_check_mark: Distortion
+  - :white_large_square: Bitcrushing, Samplerate reduction
+  - :white_large_square: Distortion
 - :white_large_square: FX *send* for Reverb / Delay busses
 - :white_large_square: Velocity -> Filter Cutoff ([details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65944670))
 - :white_check_mark: Stereo and Mono samples
@@ -48,3 +48,4 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :white_large_square: Retrigger ([Refactor style](https://cloud.githubusercontent.com/assets/106664/5331813/dfe8f690-7e32-11e4-88ad-ff2baae1f8ad.png)).
 - :white_large_square: Control groups (like mute-groups)
 - :white_large_square: Loads "drum-loop" samples, with auto-slicing (aubio onset)
+- :white_large_square: Time-Stretching maintaining pitch: per Sample (offline, rubberband)
