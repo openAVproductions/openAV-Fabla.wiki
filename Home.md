@@ -18,7 +18,9 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - FX *send* for Reverb
 - Velocity -> Filter Cutoff ([details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65944670))
 - Stereo and Mono samples
-- Velocity layers
+- Multi-sampled
+  - Velocity layers
+  - Round robin triggering
 - Mute groups
 - Trigger modes( play-to-end, note-off )
 - Adjustable start time
