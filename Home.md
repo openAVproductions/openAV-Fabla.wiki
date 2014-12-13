@@ -39,8 +39,8 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_large_square: 4-band parametric EQ
   - :white_large_square: AuxBus returns
 - :white_large_square: AuxBus FX
-  - :white_large_square: Reverb: Time, Damping parameters (Roomy, 100% wet - its an AuxBus)
-  - :white_large_square: Delay: Time, Volume and Feedback (Della, 100% wet - its an AuxBus)
+  - :white_large_square: Reverb: Time, Damping parameters (Roomy, 100% wet AuxBus)
+  - :white_large_square: Delay: Time, Volume and Feedback (Della, 100% wet AuxBus)
 
 #### Wishlist (Probably 2.1)
 - :white_large_square: Entire UI resize: this can be a bit tricky, but perhaps. I'll check it out.
