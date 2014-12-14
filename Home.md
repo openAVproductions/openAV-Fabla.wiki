@@ -8,8 +8,8 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 
 ## Features
 - :ballot_box_with_check: 16 pads, 4 banks 
-- :white_large_square: Easy preview and load of samples
-- :white_large_square: Drag-N-Drop from file browser
+- :ballot_box_with_check: Easy preview and load of samples (UI mockups created)
+- :white_large_square: Drag-N-Drop from file browser (Needs PUGL X11 DnD work)
 - :white_large_square: LV2 requiredFeature state:makePath; for portable presets
 
 ### Pad Features
@@ -20,13 +20,13 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :white_large_square: FX *send* for Reverb / Delay busses
 - :white_large_square: Velocity -> Filter Cutoff ([details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65944670))
 - :white_check_mark: Stereo and Mono samples
-- :white_check_mark: Multi-sampled
+- :white_check_mark: Multi-Samples per Pad
   - :white_check_mark: Single Sample
   - :white_check_mark: Velocity layers
-  - :white_check_mark: Round Robin switching
-- :white_large_square: Repitch playback (using resampling)
+  - :white_check_mark: Round Robin Switching
+- :white_large_square: Re-pitched playback (Re-sampling)
 - :white_large_square: Mute groups
-- :white_large_square: Trigger modes( play-to-end, note-off )
+- :white_large_square: Trigger modes (play-to-end, note-off)
 - :white_large_square: Adjustable start time
 - :white_large_square: Renaming pads / Samples (or smarter presentation of names)
 
