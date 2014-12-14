@@ -6,14 +6,17 @@ If you are actually here to discuss new features for Fabla 2.0, then you're in t
 # Fabla 2.0 Road Map
 This section details the accepted ideas for Fabla 2.0. If you wish to discuss ideas, please post at https://github.com/harryhaaren/openAV-Fabla/issues/36 : I recieve email notification of posts, and will respond in a timely manner.
 
-## Features
+## DSP Features
 - :ballot_box_with_check: 16 pads, 4 banks 
-- :ballot_box_with_check: Easy preview and load of samples (UI mockups created)
-- :white_large_square: Drag-N-Drop from file browser (Needs PUGL X11 DnD work)
 - :white_large_square: LV2 requiredFeature state:makePath; for portable presets
 
+## UI Features
+- :white_check_mark: UX workflow design to aid live-performance
+- :ballot_box_with_check: Easy preview and load of samples (UI mockups created)
+- :white_large_square: Drag-N-Drop from file browser (Needs PUGL X11 DnD work)
+
 ### Pad Features
-- :white_check_mark:FX per sample
+- :white_check_mark: FX per sample
   -  :ballot_box_with_check: 2x Filter (Switchable High/Low/Band-pass with Resonance)
   - :white_large_square: Bitcrushing, Samplerate reduction
   - :white_large_square: Distortion
