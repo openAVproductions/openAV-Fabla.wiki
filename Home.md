@@ -6,16 +6,16 @@ If you are actually here to discuss new features for Fabla 2.0, then you're in t
 # Fabla 2.0 Road Map
 This section details the accepted ideas for Fabla 2.0. If you wish to discuss ideas, please post at https://github.com/harryhaaren/openAV-Fabla/issues/36 : I recieve email notification of posts, and will respond in a timely manner.
 
-## DSP Features
-- :ballot_box_with_check: 16 pads, 4 banks 
-- :white_large_square: LV2 requiredFeature state:makePath; for portable presets
-
 ## UI Features
 - :white_check_mark: UX workflow design to aid live-performance
 - :ballot_box_with_check: Easy preview and load of samples (UI mockups created)
 - :white_large_square: Drag-N-Drop from file browser (Needs PUGL X11 DnD work)
 
-### Pad Features
+## DSP Features
+- :ballot_box_with_check: 16 pads, 4 banks 
+- :white_large_square: LV2 requiredFeature state:makePath; for portable presets
+
+#### Pad Features
 - :white_check_mark: FX per sample
   -  :ballot_box_with_check: 2x Filter (Switchable High/Low/Band-pass with Resonance)
   - :white_large_square: Bitcrushing, Samplerate reduction
@@ -33,7 +33,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :white_large_square: Adjustable start time
 - :white_large_square: Renaming pads / Samples (or smarter presentation of names)
 
-### Master features
+#### Master features
 - :white_large_square: Master FX
   - :white_large_square: Filters
   - :white_large_square: Bitcrush / SampRate Reduction
@@ -45,10 +45,14 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_large_square: Reverb: Time, Damping parameters (Roomy, 100% wet AuxBus)
   - :white_large_square: Delay: Time, Volume and Feedback (Della, 100% wet AuxBus)
 
-#### Wishlist (Probably 2.1)
-- :white_large_square: Entire UI resize: this can be a bit tricky, but perhaps. I'll check it out.
-- :white_large_square: Ring Modulation: [see here for details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65942480).
-- :white_large_square: Retrigger ([Refactor style](https://cloud.githubusercontent.com/assets/106664/5331813/dfe8f690-7e32-11e4-88ad-ff2baae1f8ad.png)).
-- :white_large_square: Control groups (like mute-groups)
-- :white_large_square: Loads "drum-loop" samples, with auto-slicing (aubio onset)
-- :white_large_square: Time-Stretching maintaining pitch: per Sample (offline, rubberband)
+### Wishlist (Probably 2.1)
+- UI
+  - :white_large_square: LV2 Extension / Options so presets can be included in UI
+  - :white_large_square: Entire UI resize: this can be a bit tricky, but perhaps. I'll check it out.
+- DSP
+  - :white_large_square: Ring Modulation: [see here for details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65942480).
+  - :white_large_square: Retrigger ([Refactor style](https://cloud.githubusercontent.com/assets/106664/5331813/dfe8f690-7e32-11e4-88ad-ff2baae1f8ad.png)).
+  - :white_large_square: Control groups (like mute-groups)
+  - :white_large_square: Loads "drum-loop" samples, with auto-slicing (aubio onset)
+  - :white_large_square: Time-Stretching maintaining pitch: per Sample (offline, rubberband)
+  - :white_large_square: AuxBus LV2 extension to expose them to the host DAW
