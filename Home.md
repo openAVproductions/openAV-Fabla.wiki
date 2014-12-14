@@ -9,11 +9,12 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 ## UI Features
 - :white_check_mark: UX workflow design to aid live-performance
 - :ballot_box_with_check: Easy preview and load of samples (UI mockups created)
-- :white_large_square: Drag-N-Drop from file browser (Needs PUGL X11 DnD work)
+- :white_large_square: More widgets + details worked out for existing widgets
 
 ## DSP Features
 - :ballot_box_with_check: 16 pads, 4 banks 
 - :white_large_square: LV2 requiredFeature state:makePath; for portable presets
+- :ballot_box_with_check: LV2 Atom communication framework in place
 
 #### Pad Features
 - :white_check_mark: FX per sample
@@ -49,6 +50,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - UI
   - :white_large_square: LV2 Extension / Options so presets can be included in UI
   - :white_large_square: Entire UI resize: this can be a bit tricky, but perhaps. I'll check it out.
+  - :white_large_square: Drag-N-Drop from file browser (Needs PUGL X11 DnD to be implemented)
 - DSP
   - :white_large_square: Ring Modulation: [see here for details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65942480).
   - :white_large_square: Retrigger ([Refactor style](https://cloud.githubusercontent.com/assets/106664/5331813/dfe8f690-7e32-11e4-88ad-ff2baae1f8ad.png)).
