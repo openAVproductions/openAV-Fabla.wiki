@@ -4,13 +4,19 @@ You probably want to look at http://openavproductions.com/fabla.
 If you are actually here to discuss new features for Fabla 2.0, then you're in the right place!
 
 # Fabla 2.0 Road Map
-This section details the accepted ideas for Fabla 2.0. If you wish to discuss ideas, please post at https://github.com/harryhaaren/openAV-Fabla/issues/36 : I recieve email notification of posts, and will respond in a timely manner.
+This section details the accepted ideas for Fabla 2.0. If you wish to discuss ideas, please post at https://github.com/harryhaaren/openAV-Fabla/issues/36 : I receive email notification of posts, and will respond in a timely manner.
 
 ## UI Features
 - :white_check_mark: UX workflow design to aid live-performance
 - :ballot_box_with_check: Easy preview and load of samples (UI mockups created)
 - :white_large_square: More widgets + details worked out for existing widgets
-
+- :ballot_box_with_check: Visual Feedback
+  - :white_check_mark: Show sample play events
+  - :white_large_square: Show sample mute events
+- :ballot_box_with_check: Performance Mode
+  - :white_check_mark: Initial mockups and design
+  - :white_large_square: Details of graphics
+  - :white_large_square: User discussion / testing
 ## DSP Features
 - :ballot_box_with_check: 16 pads, 4 banks 
 - :white_large_square: LV2 requiredFeature state:makePath; for portable presets
