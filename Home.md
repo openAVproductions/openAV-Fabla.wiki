@@ -17,6 +17,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_check_mark: Initial mockups and design
   - :white_large_square: Details of graphics
   - :white_large_square: User discussion / testing
+
 ## DSP Features
 - :ballot_box_with_check: 16 pads, 4 banks 
 - :white_large_square: LV2 requiredFeature state:makePath; for portable presets
