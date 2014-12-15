@@ -57,6 +57,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - UI
   - :white_large_square: LV2 Extension / Options so presets can be included in UI
   - :white_large_square: Entire UI resize: this can be a bit tricky, but perhaps. I'll check it out.
+  - :white_check_mark: Drag-N-Drop support *inside* AVTK from one widget to another.
   - :white_large_square: Drag-N-Drop from file browser (Needs PUGL X11 DnD to be implemented)
 - DSP
   - :white_large_square: Ring Modulation: [see here for details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65942480).
