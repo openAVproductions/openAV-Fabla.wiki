@@ -37,9 +37,9 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_check_mark: Velocity layers
   - :white_check_mark: Round Robin Switching
 - :white_large_square: Re-pitched playback (Re-sampling)
-- :white_large_square: Mute groups
+- :white_check_mark: Mute groups
 - :white_large_square: Trigger modes (play-to-end, note-off)
-- :white_large_square: Adjustable start time
+- :ballot_box_with_check: Adjustable start time
 - :white_large_square: Renaming pads / Samples (or smarter presentation of names)
 
 #### Master features
