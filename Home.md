@@ -26,6 +26,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_large_square: LV2 requiredFeature state:makePath (for portable presets)
 - :white_check_mark: LV2 Atom communication framework in place
 - :white_check_mark: LV2 Atom UI->DSP messages implemented with clean code
+- :white_check_mark: LV2 Atom DSP->UI messages with UI state replies
 
 #### Pad Features
 - :white_check_mark: FX per sample
