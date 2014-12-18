@@ -32,11 +32,13 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :white_large_square: FX *send* for Reverb / Delay busses
 - :white_large_square: Velocity -> Filter Cutoff ([details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65944670))
 - :white_check_mark: Stereo and Mono samples
+- :white_check_mark: Panning per sample
+- :white_check_mark: Gain per sample
 - :white_check_mark: Multi-Samples per Pad
   - :white_check_mark: Single Sample
   - :white_check_mark: Velocity layers
   - :white_check_mark: Round Robin Switching
-- :white_check_mark: Re-pitched playback (Re-sampling)
+- :white_check_mark: High-quality resample playback (Cubic 4-point with Hermite-curve, -42dB)
 - :white_check_mark: Mute groups
 - :white_large_square: Trigger modes (play-to-end, note-off)
 - :ballot_box_with_check: Adjustable start time
