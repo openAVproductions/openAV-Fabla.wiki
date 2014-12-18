@@ -18,6 +18,8 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_check_mark: Initial mockups and design
   - :white_large_square: Details of graphics
   - :white_large_square: User discussion / testing
+- :white_check_mark: Waveform display of current sample
+- :white_check_mark: Visual feedback on selected sample
 
 ## DSP Features
 - :white_large_square: Zipper filters for gain/pan
