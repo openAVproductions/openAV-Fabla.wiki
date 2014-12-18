@@ -20,9 +20,10 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_large_square: User discussion / testing
 
 ## DSP Features
-- :ballot_box_with_check: 16 pads, 4 banks 
+- :white_check_mark: 16 pads, 4 banks 
 - :white_large_square: LV2 requiredFeature state:makePath; for portable presets
-- :ballot_box_with_check: LV2 Atom communication framework in place
+- :white_check_mark: LV2 Atom communication framework in place
+- :white_check_mark: LV2 Atom UI->DSP messages implemented with clean code
 
 #### Pad Features
 - :white_check_mark: FX per sample
@@ -41,7 +42,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :white_check_mark: High-quality resample playback (Cubic 4-point with Hermite-curve, -42dB)
 - :white_check_mark: Mute groups
 - :white_large_square: Trigger modes (play-to-end, note-off)
-- :ballot_box_with_check: Adjustable start time
+- :white_check_mark: Adjustable start time
 - :white_large_square: Renaming pads / Samples (or smarter presentation of names)
 
 #### Master features
