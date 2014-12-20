@@ -18,6 +18,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_large_square: Layer names / details
   - :white_large_square: Last played layer
 - :ballot_box_with_check: Sample Visual Feedback
+  - :white_check_mark: Waveform display
   - :white_large_square: Name
   - :white_large_square: Channels
   - :white_large_square: Frames
@@ -27,29 +28,23 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_check_mark: Pitch
   - :white_check_mark: Start-point
   - :white_large_square: ADSR State
-  - :white_large_square: FX State
-- :ballot_box_with_check: Performance Mode
-  - :white_check_mark: Initial mockups and design
-  - :white_large_square: Details of graphics
-  - :white_large_square: User discussion / testing
-- :white_check_mark: Waveform display of current sample
+  - :white_large_square: Filter State
 
 ## DSP Features
-- :white_large_square: Zipper filters for gain/pan
-- :white_check_mark: 16 pads, 4 banks 
-- :white_large_square: LV2 State Save / Restore
-  - :white_large_square: LV2 requiredFeature state:makePath (for portable presets)
 - :white_check_mark: LV2 Atom communication framework in place
 - :white_check_mark: LV2 Atom UI->DSP messages implemented with clean code
 - :white_check_mark: LV2 Atom DSP->UI messages with UI state replies
+- :white_large_square: Zipper filters for gain/pan
+- :white_check_mark: 16 pads, 4 banks
+- :white_large_square: Worker thread sample loading
+- :white_large_square: LV2 State Save / Restore
+  - :white_large_square: LV2 requiredFeature state:makePath (for portable presets)
+
 
 #### Pad Features
-- :white_check_mark: FX per sample
-  -  :ballot_box_with_check: 2x Filter (Switchable High/Low/Band-pass with Resonance)
-  - :white_large_square: Bitcrushing, Samplerate reduction
-  - :white_large_square: Distortion
-- :white_large_square: FX *send* for Reverb / Delay busses
-- :white_large_square: Velocity -> Filter Cutoff ([details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65944670))
+- :ballot_box_with_check: FX per sample
+  - :white_large_square: 1x Dynamic Filter
+  -  :ballot_box_with_check: Filter switch modes (High/Low/Band-pass + Resonance)
 - :white_check_mark: Stereo and Mono samples
 - :white_check_mark: Panning per sample
 - :white_check_mark: Gain per sample
@@ -57,7 +52,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_check_mark: Single Sample
   - :white_check_mark: Velocity layers
   - :white_check_mark: Round Robin Switching
-- :white_check_mark: High-quality resample playback (Cubic 4-point with Hermite-curve, -42dB)
+- :white_check_mark: High-quality resample playback (Cubic 4-point with Hermite-curve, -42dB AA)
 - :white_check_mark: Mute groups
 - :white_large_square: Trigger modes (play-to-end, note-off)
 - :white_check_mark: Adjustable start time
@@ -76,10 +71,23 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_large_square: Delay: Time, Volume and Feedback (Della, 100% wet AuxBus)
 
 ### Wishlist (Probably 2.1)
+- Pad Features
+  - :white_large_square: FX *send* for Reverb / Delay busses
+- :white_check_mark: FX per sample
+  -  :white_large_square: 2x Filter (Switchable High/Low/Band-pass with Resonance)
+  - :white_large_square: Bitcrushing, Samplerate reduction
+  - :white_large_square: Distortion
+- :white_large_square: Velocity -> Filter Cutoff ([details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65944670))
+
 - UI
   - :white_large_square: LV2 Extension / Options so presets can be included in UI
   - :white_large_square: Entire UI resize: this can be a bit tricky, but perhaps. I'll check it out.
   - :white_large_square: Drag-N-Drop from file browser (Needs PUGL X11 DnD to be implemented)
+- :ballot_box_with_check: Performance Mode
+  - :white_check_mark: Initial mockups and design
+  - :white_large_square: Details of graphics
+  - :white_large_square: User discussion / testing
+
 - DSP
   - :white_large_square: Ring Modulation: [see here for details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65942480).
   - :white_large_square: Retrigger ([Refactor style](https://cloud.githubusercontent.com/assets/106664/5331813/dfe8f690-7e32-11e4-88ad-ff2baae1f8ad.png)).
