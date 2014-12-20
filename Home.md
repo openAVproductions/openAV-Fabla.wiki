@@ -14,13 +14,14 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :ballot_box_with_check: Visual Feedback
   - :white_check_mark: Pad play / stop events
   - :white_check_mark: Sample gain / pan / pitch / start-point
-  - :white_check_mark: Mute Group
+  - :white_large_square: Sample Trigger Mode
+  - :white_large_square: ADSR State
+  - :white_large_square: FX State
 - :ballot_box_with_check: Performance Mode
   - :white_check_mark: Initial mockups and design
   - :white_large_square: Details of graphics
   - :white_large_square: User discussion / testing
 - :white_check_mark: Waveform display of current sample
-- :white_check_mark: Visual feedback on selected sample
 
 ## DSP Features
 - :white_large_square: Zipper filters for gain/pan
