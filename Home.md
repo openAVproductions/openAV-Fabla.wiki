@@ -84,6 +84,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_large_square: Ring Modulation: [see here for details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65942480).
   - :white_large_square: Retrigger ([Refactor style](https://cloud.githubusercontent.com/assets/106664/5331813/dfe8f690-7e32-11e4-88ad-ff2baae1f8ad.png)).
   - :white_large_square: Control groups (like mute-groups)
+  - :white_large_square: Velocity curve for note-on events: [details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-67737212)
   - :white_large_square: Loads "drum-loop" samples, with auto-slicing (aubio onset)
   - :white_large_square: Time-Stretching maintaining pitch: per Sample (offline, rubberband)
   - :white_large_square: AuxBus LV2 extension to expose them to the host DAW
