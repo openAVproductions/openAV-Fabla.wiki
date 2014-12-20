@@ -11,9 +11,14 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :ballot_box_with_check: Easy preview and load of samples (UI mockups created)
   - :white_check_mark: Drag-N-Drop support *inside* AVTK (eg Sample from one Pad to another)
 - :white_large_square: More widgets + details worked out for existing widgets
-- :ballot_box_with_check: Visual Feedback
+- :ballot_box_with_check: Pad Visual Feedback
   - :white_check_mark: Pad play / stop events
-  - :white_check_mark: Sample gain / pan / pitch / start-point
+  - :white_check_mark: Pad Mute Group
+- :ballot_box_with_check: Sample Visual Feedback
+  - :white_check_mark: Gain
+  - :white_check_mark: Pan
+  - :white_check_mark: Pitch
+  - :white_check_mark: Start-point
   - :white_large_square: Sample Trigger Mode
   - :white_large_square: ADSR State
   - :white_large_square: FX State
