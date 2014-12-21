@@ -11,6 +11,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :ballot_box_with_check: Easy preview and load of samples (UI mockups created)
   - :white_check_mark: Drag-N-Drop support *inside* AVTK (eg Sample from one Pad to another)
 - :white_large_square: More widgets + details worked out for existing widgets
+- :ballot_box_with_check: Sample loading pane for browsing samples
 - :ballot_box_with_check: Pad Visual Feedback
   - :white_check_mark: Pad play / stop events
   - :white_check_mark: Pad Mute Group
@@ -28,7 +29,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_check_mark: Pitch
   - :white_check_mark: Start-point
   - :white_large_square: ADSR State
-  - :white_large_square: Filter State
+  - :white_check_mark: Filter State
 
 ## DSP Features
 - :white_check_mark: LV2 Atom communication framework in place
@@ -36,15 +37,15 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :white_check_mark: LV2 Atom DSP->UI messages with UI state replies
 - :white_large_square: Zipper filters for gain/pan
 - :white_check_mark: 16 pads, 4 banks
-- :white_large_square: Worker thread sample loading
+- :white_check_mark: Worker thread sample loading
 - :white_large_square: LV2 State Save / Restore
   - :white_large_square: LV2 requiredFeature state:makePath (for portable presets)
 
 
 #### Pad Features
 - :ballot_box_with_check: FX per sample
-  - :white_large_square: 1x Dynamic Filter
-  -  :ballot_box_with_check: Filter switch modes (High/Low/Band-pass + Resonance)
+  - :white_check_mark: 1x Dynamic Filter
+  - :white_check_mark: Filter switch modes (High/Low/Band-pass + Resonance)
 - :white_check_mark: Stereo and Mono samples
 - :white_check_mark: Panning per sample
 - :white_check_mark: Gain per sample
