@@ -74,24 +74,31 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_large_square: Delay: Time, Volume and Feedback (Della, 100% wet AuxBus)
 
 ### Wishlist (Probably 2.1)
-- Pad Features
-  - :white_large_square: FX *send* for Reverb / Delay busses
+#### Pad Features
+- :white_large_square: FX *send* for Reverb / Delay busses
 - :white_check_mark: FX per sample
-  -  :white_large_square: 2x Filter (Switchable High/Low/Band-pass with Resonance)
+  - :white_large_square: 2nd Filter (Switchable High/Low/Band-pass with Resonance)
   - :white_large_square: Bitcrushing, Samplerate reduction
   - :white_large_square: Distortion
-- :white_large_square: Velocity -> Filter Cutoff ([details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65944670))
+  - :white_large_square: Equalizer (4 band parametric)
+  - :white_large_square: Time-Stretching with pitch constant
+- :white_large_square: Velocity mappings
+  - :white_large_square: Playback Volume
+  - :white_large_square: Sample start position
+  - :white_large_square: ADSR Attack
+  - :white_large_square: Filter Cutoff ([details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65944670))
 
-- UI
-  - :white_large_square: LV2 Extension / Options so presets can be included in UI
-  - :white_large_square: Entire UI resize: this can be a bit tricky, but perhaps. I'll check it out.
-  - :white_large_square: Drag-N-Drop from file browser (Needs PUGL X11 DnD to be implemented)
+
+#### UI
+- :white_large_square: LV2 Extension / Options so presets can be included in UI
+- :white_large_square: Entire UI resize: this can be a bit tricky, but perhaps. I'll check it out.
+- :white_large_square: Drag-N-Drop from file browser (Needs PUGL X11 DnD to be implemented)
 - :ballot_box_with_check: Performance Mode
   - :white_check_mark: Initial mockups and design
   - :white_large_square: Details of graphics
   - :white_large_square: User discussion / testing
 
-- DSP
+#### DSP
   - :white_large_square: Ring Modulation: [see here for details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65942480).
   - :white_large_square: Retrigger ([Refactor style](https://cloud.githubusercontent.com/assets/106664/5331813/dfe8f690-7e32-11e4-88ad-ff2baae1f8ad.png)).
   - :white_large_square: Control groups (like mute-groups)
