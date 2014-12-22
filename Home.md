@@ -15,7 +15,8 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :ballot_box_with_check: Pad Visual Feedback
   - :white_check_mark: Pad play / stop events
   - :white_check_mark: Pad Mute Group
-  - :white_large_square: Trigger Type (Single,Velocity,Round-Robin)
+  - :white_check_mark: Trigger Mode (Gated / One-Shot)
+  - :white_check_mark: Sample switch type (Single,Velocity,Round-Robin)
   - :white_large_square: Layer names / details
   - :white_large_square: Last played layer
 - :ballot_box_with_check: Sample Visual Feedback
