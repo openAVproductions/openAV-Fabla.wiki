@@ -38,7 +38,9 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :white_check_mark: 16 pads, 4 banks
 - :white_check_mark: Worker thread sample loading
 - :white_check_mark: Resampling files of non-native sample-rate
-- :white_large_square: LV2 State Save / Restore
+- :ballot_box_with_check: LV2 State Save / Restore
+  - :white_check_mark: Bank / Pad / Layer data written on save()
+  - :white_large_square: Bank / Pad / Layer data back in effect after restore()
   - :white_large_square: LV2 requiredFeature state:makePath (for portable presets)
 
 
