@@ -9,8 +9,6 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 ## UI Features
 - :white_check_mark: UX workflow design to aid live-performance
 - :ballot_box_with_check: Easy preview and load of samples (UI mockups created)
-  - :white_check_mark: Drag-N-Drop support *inside* AVTK (eg Sample from one Pad to another)
-- :white_large_square: More widgets + details worked out for existing widgets
 - :ballot_box_with_check: Sample loading pane for browsing samples
 - :ballot_box_with_check: Pad Visual Feedback
   - :white_check_mark: Pad play / stop events
@@ -55,7 +53,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_check_mark: Single Sample playback
   - :white_check_mark: Velocity layered playback
   - :white_check_mark: Round Robin playback
-- :white_check_mark: High-quality resample playback (Cubic 4-point with Hermite-curve, -42dB AA)
+- :white_check_mark: High-quality resample playback (Cubic 4-point Hermite-curve, -42dB AA)
 - :white_check_mark: 8 mute groups
 - :white_check_mark: Trigger modes (one-shot, MIDI-gated)
 - :white_check_mark: Adjustable start time
@@ -68,10 +66,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_large_square: Distortion
   - :white_large_square: Expansion / Limiting
   - :white_large_square: 4-band parametric EQ
-  - :white_large_square: AuxBus returns
-- :white_large_square: AuxBus FX
-  - :white_large_square: Reverb: Time, Damping parameters (Roomy, 100% wet AuxBus)
-  - :white_large_square: Delay: Time, Volume and Feedback (Della, 100% wet AuxBus)
+
 
 ### Wishlist (Probably 2.1)
 #### Pad Features
@@ -88,7 +83,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_large_square: Sample start position
   - :white_large_square: ADSR Attack
   - :white_large_square: Filter Cutoff ([details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65944670))
-
+- :white_check_mark: Drag-N-Drop support *inside* AVTK (eg Sample from one Pad to another)
 
 #### UI
 - :white_large_square: LV2 Extension / Options so presets can be included in UI
@@ -99,6 +94,12 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_check_mark: Initial mockups and design
   - :white_large_square: Details of graphics
   - :white_large_square: User discussion / testing
+
+#### Master Bus
+- :white_large_square: AuxBus returns
+- :white_large_square: AuxBus FX
+  - :white_large_square: Reverb: Time, Damping parameters (Roomy, 100% wet AuxBus)
+  - :white_large_square: Delay: Time, Volume and Feedback (Della, 100% wet AuxBus)
 
 #### DSP
   - :white_large_square: Ring Modulation: [see here for details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-65942480).
