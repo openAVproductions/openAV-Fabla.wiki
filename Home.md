@@ -17,7 +17,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_check_mark: Pad Mute Group
   - :white_check_mark: Trigger Mode (Gated / One-Shot)
   - :white_check_mark: Sample switch type (Single,Velocity,Round-Robin)
-  - :white_large_square: Layer names / details
+  - :white_large_square: Layer names / details  / play button
   - :white_large_square: Last played layer
 - :ballot_box_with_check: Sample Visual Feedback
   - :white_check_mark: Waveform display
@@ -45,19 +45,19 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 
 
 #### Pad Features
-- :ballot_box_with_check: FX per sample
+- :white_check_mark: FX per sample
   - :white_check_mark: 1x Dynamic Filter
   - :white_check_mark: Filter switch modes (High/Low/Band-pass + Resonance)
 - :white_check_mark: Stereo and Mono samples
 - :white_check_mark: Panning per sample
 - :white_check_mark: Gain per sample
 - :white_check_mark: Multi-Samples per Pad
-  - :white_check_mark: Single Sample
-  - :white_check_mark: Velocity layers
-  - :white_check_mark: Round Robin Switching
+  - :white_check_mark: Single Sample playback
+  - :white_check_mark: Velocity layered playback
+  - :white_check_mark: Round Robin playback
 - :white_check_mark: High-quality resample playback (Cubic 4-point with Hermite-curve, -42dB AA)
-- :white_check_mark: Mute groups
-- :white_large_square: Trigger modes (play-to-end, note-off)
+- :white_check_mark: 8 mute groups
+- :white_check_mark: Trigger modes (one-shot, MIDI-gated)
 - :white_check_mark: Adjustable start time
 - :white_large_square: Renaming pads / Samples (or smarter presentation of names)
 
@@ -82,6 +82,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_large_square: Distortion
   - :white_large_square: Equalizer (4 band parametric)
   - :white_large_square: Time-Stretching with pitch constant
+  - :white_large_square: Content dependant pitch/stretch (melodic / percussive)
 - :white_large_square: Velocity mappings
   - :white_large_square: Playback Volume
   - :white_large_square: Sample start position
@@ -92,6 +93,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 #### UI
 - :white_large_square: LV2 Extension / Options so presets can be included in UI
 - :white_large_square: Entire UI resize: this can be a bit tricky, but perhaps. I'll check it out.
+- :white_large_square: AVTK DnD with type identifier for re-arranging pads.
 - :white_large_square: Drag-N-Drop from file browser (Needs PUGL X11 DnD to be implemented)
 - :ballot_box_with_check: Performance Mode
   - :white_check_mark: Initial mockups and design
