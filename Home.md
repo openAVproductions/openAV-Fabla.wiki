@@ -15,14 +15,16 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_check_mark: Pad Mute Group
   - :white_check_mark: Trigger Mode (Gated / One-Shot)
   - :white_check_mark: Sample switch type (Single,Velocity,Round-Robin)
-  - :white_large_square: Layer names / details  / play button
-  - :white_large_square: Last played layer
+  - :white_check_mark: Layer names
+  - :white_large_square: Layer play button
+  - :white_large_square: Layer velocity ranges
+  - :white_check_mark: Last played layer
 - :ballot_box_with_check: Sample Visual Feedback
   - :white_check_mark: Waveform display
   - :white_large_square: Name
   - :white_large_square: Channels
-  - :white_large_square: Frames
-  - :white_large_square: Velocity Range
+  - :white_large_square: Frames / duration
+  - :white_large_square: Velocity Ranges
   - :white_check_mark: Gain
   - :white_check_mark: Pan
   - :white_check_mark: Pitch
@@ -40,8 +42,8 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :white_check_mark: Resampling files of non-native sample-rate
 - :ballot_box_with_check: LV2 State Save / Restore
   - :white_check_mark: Bank / Pad / Layer data written on save()
-  - :white_large_square: Bank / Pad / Layer data back in effect after restore()
-  - :white_large_square: LV2 requiredFeature state:makePath (for portable presets)
+  - :white_check_mark: Bank / Pad / Layer data back in effect after restore()
+  - :white_check_mark: LV2 requiredFeature state:makePath (for portable presets)
 
 
 #### Pad Features
