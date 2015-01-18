@@ -16,20 +16,19 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_check_mark: Trigger Mode (Gated / One-Shot)
   - :white_check_mark: Sample switch type (Single,Velocity,Round-Robin)
   - :white_check_mark: Layer names
-  - :white_large_square: Layer play button
-  - :white_large_square: Layer velocity ranges
+  - :white_check_mark: Layer play button
+  - :ballot_box_with_check: Layer velocity ranges
   - :white_check_mark: Last played layer
 - :ballot_box_with_check: Sample Visual Feedback
   - :white_check_mark: Waveform display
-  - :white_large_square: Name
-  - :white_large_square: Channels
-  - :white_large_square: Frames / duration
-  - :white_large_square: Velocity Ranges
+  - :white_check_mark: Name
+  - :white_check_mark: Frames / duration
+  - :ballot_box_with_check: Velocity Ranges
   - :white_check_mark: Gain
   - :white_check_mark: Pan
   - :white_check_mark: Pitch
   - :white_check_mark: Start-point
-  - :white_large_square: ADSR State
+  - :white_check_mark: ADSR State
   - :white_check_mark: Filter State
 
 ## DSP Features
@@ -40,7 +39,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :white_check_mark: 16 pads, 4 banks
 - :white_check_mark: Worker thread sample loading
 - :white_check_mark: Resampling files of non-native sample-rate
-- :ballot_box_with_check: LV2 State Save / Restore
+- :white_check_mark: LV2 State Save / Restore
   - :white_check_mark: Bank / Pad / Layer data written on save()
   - :white_check_mark: Bank / Pad / Layer data back in effect after restore()
   - :white_check_mark: LV2 requiredFeature state:makePath (for portable presets)
