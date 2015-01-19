@@ -23,7 +23,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_check_mark: Waveform display
   - :white_check_mark: Name
   - :white_check_mark: Frames / duration
-  - :ballot_box_with_check: Velocity Ranges
+  - :ballot_box_with_check: : Velocity Ranges
   - :white_check_mark: Gain
   - :white_check_mark: Pan
   - :white_check_mark: Pitch
@@ -60,7 +60,6 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :white_check_mark: 8 mute groups
 - :white_check_mark: Trigger modes (one-shot, MIDI-gated)
 - :white_check_mark: Adjustable start time
-- :white_large_square: Renaming pads / Samples (or smarter presentation of names)
 
 #### Master features
 - :white_large_square: Master FX
@@ -73,6 +72,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 
 ### Wishlist (Probably 2.1)
 #### Pad Features
+- :white_large_square: Renaming pads / Samples (Needs a lot of AVTK text input work)
 - :white_large_square: FX *send* for Reverb / Delay busses
 - :white_check_mark: FX per sample
   - :white_large_square: 2nd Filter (Switchable High/Low/Band-pass with Resonance)
