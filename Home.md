@@ -63,6 +63,8 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :white_check_mark: Adjustable start time
 - :white_check_mark: Adjustable end time
 
+
+### Wishlist (Probably 2.1)
 #### Master features
 - :white_large_square: Master FX
   - :white_large_square: Filters
@@ -71,8 +73,6 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_large_square: Expansion / Limiting
   - :white_large_square: 4-band parametric EQ
 
-
-### Wishlist (Probably 2.1)
 #### Pad Features
 - :white_large_square: Renaming pads / Samples (Needs a lot of AVTK text input work)
 - :white_large_square: FX *send* for Reverb / Delay busses
