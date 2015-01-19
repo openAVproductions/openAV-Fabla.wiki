@@ -10,20 +10,20 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 - :white_check_mark: UX workflow design to aid live-performance
 - :ballot_box_with_check: Easy preview and load of samples (UI mockups created)
 - :ballot_box_with_check: Sample loading pane for browsing samples
-- :ballot_box_with_check: Pad Visual Feedback
+- :white_check_mark: Pad Visual Feedback
   - :white_check_mark: Pad play / stop events
   - :white_check_mark: Pad Mute Group
   - :white_check_mark: Trigger Mode (Gated / One-Shot)
   - :white_check_mark: Sample switch type (Single,Velocity,Round-Robin)
   - :white_check_mark: Layer names
   - :white_check_mark: Layer play button
-  - :ballot_box_with_check: Layer velocity ranges
+  - :white_check_mark: Layer velocity ranges
   - :white_check_mark: Last played layer
-- :ballot_box_with_check: Sample Visual Feedback
+- :white_check_mark: Sample Visual Feedback
   - :white_check_mark: Waveform display
   - :white_check_mark: Name
   - :white_check_mark: Frames / duration
-  - :ballot_box_with_check: : Velocity Ranges
+  - :white_check_mark: : Velocity Ranges
   - :white_check_mark: Gain
   - :white_check_mark: Pan
   - :white_check_mark: Pitch
@@ -57,9 +57,11 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_check_mark: Velocity layered playback
   - :white_check_mark: Round Robin playback
 - :white_check_mark: High-quality resample playback (Cubic 4-point Hermite-curve, -42dB AA)
-- :white_check_mark: 8 mute groups
+- :white_check_mark: Mute groups
+- :white_check_mark: Off-By groups
 - :white_check_mark: Trigger modes (one-shot, MIDI-gated)
 - :white_check_mark: Adjustable start time
+- :white_check_mark: Adjustable end time
 
 #### Master features
 - :white_large_square: Master FX
