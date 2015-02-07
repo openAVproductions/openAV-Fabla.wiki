@@ -13,7 +13,6 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_medium_small_square: Parent folder button 
   - :white_medium_small_square: Preset directories
   - :white_medium_small_square: Last used auto-opens
-
 - :white_check_mark: Pad Visual Feedback
   - :white_check_mark: Pad play / stop events
   - :white_check_mark: Pad Mute Group
