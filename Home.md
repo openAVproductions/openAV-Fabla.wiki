@@ -8,8 +8,12 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
 
 ## UI Features
 - :white_check_mark: UX workflow design to aid live-performance
-- :ballot_box_with_check: Easy preview and load of samples (UI mockups created)
+- :ballot_box_with_check: Easy preview and load of samples
 - :ballot_box_with_check: Sample loading pane for browsing samples
+  - :white_medium_small_square: Parent folder button 
+  - :white_medium_small_square: Preset directories
+  - :white_medium_small_square: Last used auto-opens
+
 - :white_check_mark: Pad Visual Feedback
   - :white_check_mark: Pad play / stop events
   - :white_check_mark: Pad Mute Group
@@ -32,6 +36,7 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_check_mark: Filter State
 
 ## DSP Features
+- :white_check_mark: AuxBus feature, routes audio to host DAW
 - :white_check_mark: LV2 Atom communication framework in place
 - :white_check_mark: LV2 Atom UI->DSP messages implemented with clean code
 - :white_check_mark: LV2 Atom DSP->UI messages with UI state replies
@@ -113,4 +118,3 @@ This section details the accepted ideas for Fabla 2.0. If you wish to discuss id
   - :white_large_square: Velocity curve for note-on events: [details](https://github.com/harryhaaren/openAV-Fabla/issues/36#issuecomment-67737212)
   - :white_large_square: Loads "drum-loop" samples, with auto-slicing (aubio onset)
   - :white_large_square: Time-Stretching maintaining pitch: per Sample (offline, rubberband)
-  - :white_large_square: AuxBus LV2 extension to expose them to the host DAW
